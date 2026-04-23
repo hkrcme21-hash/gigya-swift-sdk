@@ -78,6 +78,7 @@ class PluginViewWrapper<T: GigyaAccountProtocol>: PluginViewWrapperProtocol {
         // Present plugin view controller.
 
         pluginViewController = PluginViewController(webBridge: webBridge, pluginEvent: eventHandler!)
+        pluginViewController?.modalPresentationStyle = .overFullScreen
         
         if let pluginViewController {
             viewController.present(pluginViewController, animated: true) {
