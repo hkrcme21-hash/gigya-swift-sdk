@@ -78,15 +78,11 @@ class PluginViewWrapper<T: GigyaAccountProtocol>: PluginViewWrapperProtocol {
         // Present plugin view controller.
 
         pluginViewController = PluginViewController(webBridge: webBridge, pluginEvent: eventHandler!)
-
-        let navigationController = UINavigationController(rootViewController: pluginViewController!)
-
-        navigationController.isNavigationBarHidden = true
-        navigationController.navigationBar.isHidden = true
-        navigationController.navigationItem.hidesBackButton = true
         
-        viewController.present(navigationController, animated: true) {
-            self.webBridge?.load(html: html)
+        if let pluginViewController {
+            viewController.present(pluginViewController, animated: true) {
+                self.webBridge?.load(html: html)
+            }
         }
     }
     
