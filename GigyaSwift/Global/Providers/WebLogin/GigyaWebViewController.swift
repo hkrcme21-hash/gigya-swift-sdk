@@ -55,7 +55,7 @@ class GigyaWebViewController: UIViewController, UIAdaptivePresentationController
 
         webView.leadingAnchor.constraint(equalTo: margins.leadingAnchor).isActive = true
         webView.trailingAnchor.constraint(equalTo: margins.trailingAnchor).isActive = true
-        webView.topAnchor.constraint(equalTo: margins.topAnchor).isActive = true
+        webView.topAnchor.constraint(equalTo: view.topAnchor).isActive = true
         webView.bottomAnchor.constraint(equalTo: margins.bottomAnchor).isActive = true
 
     }
